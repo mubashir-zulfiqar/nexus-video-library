@@ -1,0 +1,469 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   Nexus Video Library — Admin Styles  (WordPress-native palette)
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* ── Root Variables ──────────────────────────────────────────────────────── */
+:root {
+    --nvl-primary:     #2271b1;
+    --nvl-primary-dk:  #135e96;
+    --nvl-bg:          #f0f0f1;
+    --nvl-surface:     #ffffff;
+    --nvl-border:      #c3c4c7;
+    --nvl-text:        #1d2327;
+    --nvl-text-muted:  #50575e;
+    --nvl-text-helper: #646970;
+    --nvl-input-border:#8c8f94;
+    --nvl-danger:      #d63638;
+    --nvl-selected:    #2271b1;
+    --nvl-font:        -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* ── Wrap ────────────────────────────────────────────────────────────────── */
+.nvl-wrap {
+    font-family: var(--nvl-font);
+    color: var(--nvl-text);
+    width: auto !important;
+    max-width: none !important;
+    box-sizing: border-box;
+    padding-bottom: 40px;
+}
+
+/* ── Page Header ─────────────────────────────────────────────────────────── */
+.nvl-page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px 0 16px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.nvl-page-header h1 {
+    font-size: 23px;
+    font-weight: 400;
+    color: var(--nvl-text);
+    margin: 0;
+    padding: 0;
+    line-height: 1.3;
+}
+
+/* ── Buttons ─────────────────────────────────────────────────────────────── */
+.nvl-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border: 1px solid transparent;
+    border-radius: 3px;
+    padding: 6px 14px;
+    font-size: 13px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: background 0.15s, color 0.15s, border-color 0.15s;
+    line-height: 1.6;
+    text-decoration: none;
+    font-family: var(--nvl-font);
+}
+.nvl-btn-sm { padding: 4px 10px; font-size: 12px; }
+
+.nvl-btn-primary {
+    background: var(--nvl-primary);
+    border-color: var(--nvl-primary-dk);
+    color: #fff;
+}
+.nvl-btn-primary:hover {
+    background: var(--nvl-primary-dk);
+    border-color: #0a4b78;
+    color: #fff;
+}
+
+.nvl-btn-secondary {
+    background: #f6f7f7;
+    border-color: var(--nvl-input-border);
+    color: var(--nvl-text);
+    box-shadow: inset 0 -1px 0 rgba(0,0,0,.1);
+}
+.nvl-btn-secondary:hover {
+    background: #f0f0f0;
+    border-color: #999;
+    color: var(--nvl-text);
+}
+
+.nvl-btn-danger {
+    background: transparent;
+    border-color: var(--nvl-danger);
+    color: var(--nvl-danger);
+}
+.nvl-btn-danger:hover {
+    background: var(--nvl-danger);
+    color: #fff;
+}
+
+.nvl-header-actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+/* Select-all label */
+.nvl-select-all-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    color: var(--nvl-text-muted);
+    cursor: pointer;
+    user-select: none;
+}
+.nvl-select-all-label input { cursor: pointer; }
+
+/* ── Card Base ───────────────────────────────────────────────────────────── */
+.nvl-card {
+    background: var(--nvl-surface);
+    border: 1px solid var(--nvl-border);
+    border-radius: 4px;
+    padding: 20px;
+    margin-bottom: 14px;
+}
+.nvl-card h3 {
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0 0 14px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #f0f0f1;
+    color: var(--nvl-text);
+}
+
+/* ── Add Form ────────────────────────────────────────────────────────────── */
+.nvl-add-form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+.nvl-add-form-left textarea,
+.nvl-add-form-right select,
+.nvl-add-form-right input[type="text"] {
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid var(--nvl-input-border);
+    border-radius: 3px;
+    padding: 7px 10px;
+    font-size: 13px;
+    font-family: var(--nvl-font);
+    color: var(--nvl-text);
+    background: #fff;
+}
+.nvl-add-form-left textarea {
+    font-family: monospace;
+    min-height: 90px;
+    resize: vertical;
+}
+.nvl-helper-text {
+    font-size: 12px;
+    color: var(--nvl-text-helper);
+    margin: 6px 0 0;
+}
+.nvl-add-form-right { display: flex; flex-direction: column; gap: 8px; }
+.nvl-add-form-actions {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+    margin-top: 4px;
+}
+
+/* ── Field Label ─────────────────────────────────────────────────────────── */
+.nvl-field-label {
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--nvl-text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 4px;
+}
+
+/* ── Filter Bar ──────────────────────────────────────────────────────────── */
+.nvl-filter-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 14px;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+}
+.nvl-filter-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+.nvl-filter-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.nvl-filter-left select,
+.nvl-filter-right input[type="text"] {
+    border: 1px solid var(--nvl-input-border);
+    border-radius: 3px;
+    padding: 5px 8px;
+    font-size: 13px;
+    font-family: var(--nvl-font);
+    color: var(--nvl-text);
+    background: #fff;
+    line-height: 1.5;
+}
+#nvl-search-input { width: 200px; }
+
+/* ── Main Area Layout — always 2-column split ────────────────────────────── */
+.nvl-main-area {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 16px;
+    align-items: start;
+    width: 100%;
+    box-sizing: border-box;
+}
+#nvl-grid-wrap    { min-width: 0; width: 100%; }
+#nvl-detail-panel { min-width: 0; width: 100%; }
+
+/* ── Video Grid ──────────────────────────────────────────────────────────── */
+.nvl-video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 10px;
+}
+.nvl-empty-state {
+    grid-column: 1 / -1;
+    color: var(--nvl-text-helper);
+    font-size: 14px;
+    padding: 20px 0;
+}
+
+/* ── Video Card ──────────────────────────────────────────────────────────── */
+.nvl-card-item {
+    cursor: pointer;
+    border-radius: 5px;
+    overflow: hidden;
+    position: relative;
+    outline: 2px solid transparent;
+    transition: outline-color 0.12s;
+}
+.nvl-card-item.selected     { outline-color: var(--nvl-selected); }
+.nvl-card-item.nvl-selected { outline-color: var(--nvl-selected); }
+
+.nvl-card-thumb {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    background: #1e1e1e;
+    background-size: cover;
+    background-position: center;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+/* Checkbox overlay */
+.nvl-card-check-wrap {
+    position: absolute;
+    top: 6px;
+    left: 6px;
+    z-index: 4;
+    cursor: pointer;
+    display: block;
+    opacity: 0;
+    transition: opacity 0.15s;
+}
+.nvl-card-item:hover .nvl-card-check-wrap,
+.nvl-card-item.nvl-selected .nvl-card-check-wrap { opacity: 1; }
+
+.nvl-card-check-wrap input[type="checkbox"] {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+.nvl-card-check-mark {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 18px;
+    height: 18px;
+    border-radius: 3px;
+    background: rgba(255,255,255,0.92);
+    border: 2px solid #fff;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.25);
+    transition: background 0.12s, border-color 0.12s;
+}
+.nvl-card-check-wrap input:checked ~ .nvl-card-check-mark {
+    background: var(--nvl-primary);
+    border-color: var(--nvl-primary);
+}
+.nvl-card-check-wrap input:checked ~ .nvl-card-check-mark::after {
+    content: '';
+    display: block;
+    width: 5px;
+    height: 9px;
+    border: 2px solid #fff;
+    border-top: none;
+    border-left: none;
+    transform: rotate(45deg) translateY(-1px);
+}
+
+/* Duration badge */
+.nvl-duration-badge {
+    position: absolute;
+    bottom: 6px;
+    right: 7px;
+    background: rgba(0, 0, 0, 0.72);
+    color: #fff;
+    font-size: 10px;
+    padding: 1px 6px;
+    border-radius: 3px;
+    z-index: 2;
+    line-height: 1.6;
+}
+
+/* Card hover actions (delete icon) */
+.nvl-card-actions {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    display: none;
+    gap: 3px;
+    z-index: 3;
+}
+.nvl-card-item:hover .nvl-card-actions { display: flex; }
+
+.nvl-action-btn {
+    width: 22px;
+    height: 22px;
+    border: none;
+    border-radius: 3px;
+    background: rgba(0, 0, 0, 0.65);
+    color: #fff;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    transition: background 0.12s;
+}
+.nvl-delete-btn:hover { background: var(--nvl-danger); }
+
+.nvl-card-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.22);
+    opacity: 0;
+    transition: opacity 0.15s;
+    border-radius: 5px;
+}
+.nvl-card-item:hover .nvl-card-overlay { opacity: 1; }
+
+/* ── Detail Panel ────────────────────────────────────────────────────────── */
+.nvl-detail-card {
+    position: sticky;
+    top: 32px;
+    min-width: 0;
+    padding: 16px;
+}
+.nvl-detail-title {
+    font-size: 13px;
+    font-weight: 600;
+    border-bottom: 1px solid #f0f0f1;
+    padding-bottom: 10px;
+    margin-bottom: 12px !important;
+}
+
+/* Placeholder */
+.nvl-dp-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 30px 16px;
+    text-align: center;
+    color: #a7aaad;
+    font-size: 13px;
+    border: 1px dashed #dcdde1;
+    border-radius: 4px;
+    background: #fafafa;
+}
+.nvl-dp-placeholder p { margin: 0; line-height: 1.5; }
+
+.nvl-detail-thumb-img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #1e1e1e;
+    background-size: cover;
+    background-position: center;
+    border-radius: 3px;
+    margin-bottom: 14px;
+}
+.nvl-detail-fields {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 14px;
+}
+.nvl-input {
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid var(--nvl-input-border);
+    border-radius: 3px;
+    padding: 6px 8px;
+    font-size: 13px;
+    font-family: var(--nvl-font);
+    color: var(--nvl-text);
+    background: #fff;
+    line-height: 1.5;
+}
+.nvl-readonly-field {
+    background: #f6f7f7;
+    border: 1px solid #e0e0e0;
+    border-radius: 3px;
+    padding: 5px 8px;
+    font-size: 12px;
+    color: var(--nvl-text-muted);
+    word-break: break-all;
+    min-height: 28px;
+    line-height: 1.5;
+}
+.nvl-detail-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    border-top: 1px solid #f0f0f1;
+    padding-top: 12px;
+}
+
+/* ── Vimeo-only note ─────────────────────────────────────────────────────── */
+.nvl-helper-note {
+    font-size: 12px;
+    color: #2271b1;
+    margin: 6px 0 0;
+    background: #f0f6fc;
+    border-left: 3px solid #2271b1;
+    padding: 5px 8px;
+    border-radius: 0 3px 3px 0;
+}
+
+/* ── Notice ──────────────────────────────────────────────────────────────── */
+.nvl-notice {
+    padding: 10px 14px;
+    border-radius: 3px;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+.nvl-notice-success { background: #edfaed; border-left: 3px solid #46b450; }
+.nvl-notice-error   { background: #ffeaea; border-left: 3px solid var(--nvl-danger); }
+
+/* ── Responsive ──────────────────────────────────────────────────────────── */
+@media (max-width: 1100px) {
+    .nvl-main-area { grid-template-columns: 1fr 260px; }
+}
+@media (max-width: 900px) {
+    .nvl-add-form-grid { grid-template-columns: 1fr; }
+    .nvl-main-area { grid-template-columns: 1fr; }
+    #nvl-detail-panel { order: -1; }
+}
